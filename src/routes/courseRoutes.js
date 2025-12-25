@@ -1,6 +1,7 @@
 const express = require("express");
 const router = express.Router();
-const db = require("../config/db");
+const db = require("../config/db");cd "D:\New folder\student-course-backend"
+
 
 // ADD COURSE (ADMIN)
 router.post("/add", (req, res) => {
